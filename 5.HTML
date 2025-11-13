@@ -1,0 +1,211 @@
+<HTML>
+	<HEAD>
+		<TITLE>Расписание занятий 3 курса</TITLE>
+	<STYLE>
+		.lesson-tooltip {
+			position: relative;
+			cursor: pointer;
+		}
+		.lesson-tooltip:hover::after {
+			content: attr(data-info);
+			position: absolute;
+			left: 0;
+			top: 100%;
+			background: #ffffcc;
+			border: 1px solid #333;
+			padding: 8px;
+			border-radius: 4px;
+			z-index: 100;
+			width: 300px;
+			box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+			font-size: 12px;
+			color: #000;
+		}
+	</STYLE>
+	</HEAD> 
+	<BODY BACKGROUND="FON.PNG" TEXT="#330066">
+	<P ALIGN="CENTER">
+	<FONT COLOR="#008080" SIZE="6" FACE="ARIAL">
+	<B>3 курс ИАИТ</B></FONT><BR>
+	</P> 
+	
+	<!-- Навигация по неделям -->
+	<TABLE WIDTH=80% ALIGN="CENTER" CELLPADDING="10">
+		<TR>
+			<TD ALIGN="CENTER">
+				<FONT SIZE="5">
+					<A HREF="#нечетная">НЕЧЕТНАЯ НЕДЕЛЯ</A> | 
+					<A HREF="#четная">ЧЕТНАЯ НЕДЕЛЯ</A>
+				</FONT>
+			</TD>
+		</TR>
+	</TABLE>
+	<BR>
+	
+	<!-- Нечетная неделя -->
+	<A NAME="нечетная"></A>
+	<P ALIGN="CENTER">
+	<FONT COLOR="#008080" SIZE="5" FACE="ARIAL">
+	<B>НЕЧЕТНАЯ НЕДЕЛЯ</B></FONT><BR><BR>
+	</P>
+	
+	<TABLE BORDER="2" WIDTH=95% ALIGN="CENTER" BGCOLOR="#99CCCC" CELLPADDING="8" CELLSPACING="0">
+	<TR BGCOLOR="#CCCCFF" ALIGN="CENTER">
+		<TD WIDTH=12%><B>Время</B></TD>
+		<TD><B>Понедельник</B></TD>
+		<TD><B>Вторник</B></TD>
+		<TD><B>Среда</B></TD>
+		<TD><B>Четверг</B></TD>
+		<TD><B>Пятница</B></TD>
+		<TD><B>Суббота</B></TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>8.00 - 9.35</B></TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюгашев Андрей Александрович | Корпус: 8, ауд. 314">Архитектура программных систем (Л)</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Фролов Кирилл Владимирович | Корпус: 8, ауд. 405">Инфраструктура разработки ПО (DevOps инженер) (Л)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>9.45 - 11.20</B></TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюгашев Андрей Александрович | Корпус: 8, ауд. 314">Архитектура программных систем (П)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюрин Евгений Андреевич | Корпус: 8, ауд. 405">Прикладное программирование на языке python (П)</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Фролов Кирилл Владимирович | Корпус: 8, ауд. 405">Инфраструктура разработки ПО (DevOps инженер) (Л)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>11.50 - 13.25</B></TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюрин Евгений Андреевич | Корпус: 8, ауд. 405">Прикладное программирование на языке python (Л)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюрин Евгений Андреевич | Корпус: 8, ауд. 405">Прикладное программирование на языке python (П)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 405">CALS- технологии в современных реалиях (Л)</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Фролов Кирилл Владимирович | Корпус: 8, ауд. 405">Инфраструктура разработки ПО (DevOps инженер) (Лб)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>13.35 - 15.10</B></TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюрин Евгений Андреевич | Корпус: 8, ауд. 405">Прикладное программирование на языке python (П)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 401">Программирование микропроцессоров в технических системах (Л)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 405">CALS- технологии в современных реалиях (Лб)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Ярославкина Екатерина Евгеньевна | Корпус: 8, ауд. 411">Методы и фреймворки анализа потоковых данных (Л)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Фролов Кирилл Владимирович | Корпус: 8, ауд. 405">Инфраструктура разработки ПО (DevOps инженер) (Лб)</TD>	
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>15.40 - 17.15</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 401">Программирование микропроцессоров в технических системах (Л)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 405">CALS- технологии в современных реалиях (Лб)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Ярославкина Екатерина Евгеньевна | Корпус: 8, ауд. 411">Методы и фреймворки анализа потоковых данных (П)</TD>
+		<TD>-</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>17.25 - 19.00</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>19.10 - 20.45</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+	</TR>
+	</TABLE>
+	<BR><BR>
+	
+	<!-- Четная неделя -->
+	<A NAME="четная"></A>
+	<P ALIGN="CENTER">
+	<FONT COLOR="#008080" SIZE="5" FACE="ARIAL">
+	<B>ЧЕТНАЯ НЕДЕЛЯ</B></FONT><BR><BR>
+	</P>
+	
+	<TABLE BORDER="2" WIDTH=95% ALIGN="CENTER" BGCOLOR="#99CCCC" CELLPADDING="8" CELLSPACING="0">
+	<TR BGCOLOR="#CCCCFF" ALIGN="CENTER">
+		<TD WIDTH=12%><B>Время</B></TD>
+		<TD><B>Понедельник</B></TD>
+		<TD><B>Вторник</B></TD>
+		<TD><B>Среда</B></TD>
+		<TD><B>Четверг</B></TD>
+		<TD><B>Пятница</B></TD>
+		<TD><B>Суббота</B></TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>8.00 - 9.35</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Бочкарев Андрей Владимирович | Корпус: 8, ауд. 405">Машинное и глубокое обучение (Л)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>9.45 - 11.20</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Бочкарев Андрей Владимирович | Корпус: 8, ауд. 405">Машинное и глубокое обучение (Л)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>11.50 - 13.25</B></TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Теплов Евгений Сергеевич | Корпус: 8, ауд. 401">Проектная деятельность</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюгашев Андрей Александрович | Корпус: 8, ауд. 314">Архитектура программных систем (Л)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Бочкарев Андрей Владимирович | Корпус: 8, ауд. 405">Машинное и глубокое обучение (Лб)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>13.35 - 15.10</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 410">Программирование микропроцессоров в технических системах (Лб)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Тюгашев Андрей Александрович | Корпус: 8, ауд. 314">Архитектура программных систем (П)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Бочкарев Андрей Владимирович | Корпус: 8, ауд. 405">Машинное и глубокое обучение (Лб)</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>15.40 - 17.15</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Мельников Евгений Владиславович | Корпус: 8, ауд. 410">Программирование микропроцессоров в технических системах (Лб)</TD>
+		<TD CLASS="lesson-tooltip" DATA-INFO="Преподаватель: Ярославкина Екатерина Евгеньевна | Корпус: 8, ауд. 401">Методы и фреймворки анализа потоковых данных (П)</TD>
+		<TD>-</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>17.25 - 19.00</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+	</TR>
+	<TR ALIGN="CENTER">
+		<TD><B>19.10 - 20.45</B></TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+		<TD>-</TD>
+	</TR>
+	</TABLE>
+	<BR><BR>
+</BODY>
+</HTML>	
