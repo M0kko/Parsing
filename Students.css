@@ -1,0 +1,31 @@
+список_студентов {
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+студент {
+    display: block;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 4px solid #3498db;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+фамилия, имя, отчество, дата_рождения {
+    display: inline-block;
+    margin-right: 15px;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+дата_рождения {
+    font-size: 14px;
+    color: #7f8c8d;
+    background-color: #fefefe;
+    border: 1px solid #bdc3c7;
+    float: right;
+    font-style: italic;
+}
